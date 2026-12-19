@@ -32,5 +32,8 @@ dist/
 Thumbs.db
 Desktop.ini
 
+# 环境变量与密钥文件
 .env
-server/.env
+.env.*
+**/.env
+!.env.example
